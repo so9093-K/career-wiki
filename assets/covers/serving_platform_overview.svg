@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">On-Premises LLM Serving Platform · Architecture</title>
+  <desc id="svg-desc">온프레미스 LLM 서빙 플랫폼. 사용자 요청은 Gateway에서 모델 Runtime으로 전달되고, Runtime Controller는 모델 운영과 GPU 자원을 관리합니다.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10171E"/>
+      <stop offset=".65" stop-color="#131B23"/>
+      <stop offset="1" stop-color="#0C1219"/>
+    </linearGradient>
+    <style><![CDATA[
+      .bg { fill: url(#background); }
+      .eyebrow { fill: #E2C17B; font: 700 27px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; letter-spacing: .8px; }
+      .h1 { fill: #F3F4F5; font: 800 77px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; letter-spacing: -3.4px; }
+      .subtitle { fill: #A8B5C1; font: 400 27px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .chip { fill: #1C252D; stroke: #394753; stroke-width: 2; }
+      .feature { fill: #E6EBEF; font: 650 27px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .box { fill: #19232B; stroke: #475460; stroke-width: 2.6; }
+      .graybox { fill: #202932; stroke: #475560; stroke-width: 2.6; }
+      .text { fill: #F2F4F6; font: 700 28px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .sub { fill: #A7B4BF; font: 400 19px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .small { fill: #B5C0C9; font: 500 20px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .runtime { fill: #F0F3F5; font: 700 24px 'Noto Sans CJK KR', 'NanumSquare', sans-serif; }
+      .path { stroke: #D5B66B; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .admin { stroke: #A89C77; stroke-width: 2.9; stroke-dasharray: 10 8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #4B5A65; stroke-width: 2.3; fill: none; stroke-linecap: round; }
+      .icon { stroke: #E0C27B; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    ]]></style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#D5B66B"/></marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A89C77"/></marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1600" height="900"/>
+  <!-- title / introductory content -->
+  <rect x="66" y="60" width="4" height="58" fill="#E2C17B"/>
+  <text class="eyebrow" x="93" y="100">AI / ML SYSTEMS</text>
+  <text class="h1" x="66" y="218">On-Premises</text>
+  <text class="h1" x="66" y="312">LLM Serving</text>
+  <text class="h1" x="66" y="406">Platform</text>
+  <text class="subtitle" x="70" y="476">모델 서빙 · 실행 관리 · GPU 자원</text>
+
+  <g aria-label="주요 기능">
+    <rect class="chip" x="69" y="554" width="424" height="72" rx="15"/>
+    <g class="icon" transform="translate(103 574)"><path d="M0 10H45L34 0M45 10L34 20M45 33H0L11 23M0 33L11 43"/></g>
+    <text class="feature" x="185" y="601">모델 전환</text>
+
+    <rect class="chip" x="69" y="646" width="424" height="72" rx="15"/>
+    <g class="icon" transform="translate(105 664)"><rect x="7" y="7" width="36" height="36" rx="5"/><path d="M14 0V7M28 0V7M42 0V7M14 43V50M28 43V50M42 43V50M0 14H7M0 28H7M0 42H7M43 14H50M43 28H50M43 42H50"/></g>
+    <text class="feature" x="185" y="694">GPU 자원 관리</text>
+
+    <rect class="chip" x="69" y="738" width="424" height="72" rx="15"/>
+    <g class="icon" transform="translate(102 753)"><path d="M47 24A22 22 0 0 0 6 13M4 5V16H16M3 31A22 22 0 0 0 44 42M47 49V38H35"/></g>
+    <text class="feature" x="185" y="786">장애 복구</text>
+  </g>
+
+  <!-- core inference path -->
+  <rect class="graybox" x="574" y="293" width="149" height="134" rx="22"/>
+  <g class="icon" transform="translate(633 310)"><rect x="0" y="0" width="32" height="25" rx="2"/><path d="M-7 34H39L32 25H0"/></g>
+  <text class="text" text-anchor="middle" x="648" y="389">사용자</text>
+
+  <path class="path" d="M723 359H789" marker-end="url(#arrow)"/>
+  <rect x="796" y="265" width="187" height="186" rx="22" fill="#232A30" stroke="#C7AA66" stroke-width="3"/>
+  <g class="icon" transform="translate(870 287)"><path d="M18 0L43 14L18 29L-7 14Z M-7 24L18 39L43 24 M-7 34L18 49L43 34"/></g>
+  <text class="text" text-anchor="middle" x="889" y="379">Gateway</text>
+  <text class="sub" text-anchor="middle" x="889" y="414">공통 API</text>
+
+  <!-- model runtimes: direct from gateway, not controller -->
+  <path class="path" d="M983 359H1162"/>
+  <text class="small" x="1068" y="339">추론 요청</text>
+  <rect class="box" x="1230" y="123" width="327" height="121" rx="19"/>
+  <path d="M1244 145V222" stroke="#D0AE64" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <rect class="box" x="1230" y="259" width="327" height="121" rx="19"/>
+  <path d="M1244 281V358" stroke="#D0AE64" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <rect class="box" x="1230" y="395" width="327" height="121" rx="19"/>
+  <path d="M1244 417V494" stroke="#D0AE64" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path class="path" d="M1162 183H1218" marker-end="url(#arrow)"/>
+  <path class="path" d="M1162 319H1218" marker-end="url(#arrow)"/>
+  <path class="path" d="M1162 456H1218" marker-end="url(#arrow)"/>
+  <path class="path" d="M1162 183V456"/>
+  <g transform="translate(1261 155)" class="icon"><path d="M22 0L44 12L22 25L0 12Z M0 12V37L22 50L44 37V12 M22 25V50"/></g>
+  <text class="runtime" x="1329" y="171">LLM 추론</text>
+  <text class="sub" x="1329" y="203">Chat / Responses</text>
+  <g transform="translate(1261 290)" class="icon"><path d="M22 0L44 12L22 25L0 12Z M0 12V37L22 50L44 37V12 M22 25V50"/></g>
+  <text class="runtime" x="1329" y="307">멀티모달 추론</text>
+  <text class="sub" x="1329" y="339">VLM</text>
+  <g transform="translate(1261 427)" class="icon"><path d="M22 0L44 12L22 25L0 12Z M0 12V37L22 50L44 37V12 M22 25V50"/></g>
+  <text class="runtime" x="1329" y="442">임베딩</text>
+  <text class="sub" x="1329" y="475">Embedding Runtime</text>
+
+  <!-- administrative control; separate from inference -->
+  <path class="admin" d="M887 451V593H1001" marker-end="url(#arrow-gray)"/>
+  <text class="small" x="925" y="569">관리 요청</text>
+  <rect class="graybox" x="1010" y="548" width="283" height="106" rx="19"/>
+  <g transform="translate(1035 577)" class="icon"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="7"/><path d="M24 0V6M24 42V48M0 24H6M42 24H48"/></g>
+  <text class="runtime" x="1097" y="579">Runtime</text>
+  <text class="runtime" x="1097" y="607">Controller</text>
+  <text class="sub" x="1097" y="632">시작·중지·전환</text>
+
+  <path class="admin" d="M1293 600H1325" marker-end="url(#arrow-gray)"/>
+  <rect class="graybox" x="1333" y="548" width="224" height="106" rx="19"/>
+  <g transform="translate(1350 581)" class="icon"><rect x="2" y="0" width="42" height="42" rx="5"/><path d="M11 -7V0M24 -7V0M37 -7V0M11 42V49M24 42V49M37 42V49"/></g>
+  <text class="runtime" x="1405" y="593">GPU 자원</text>
+  <text class="sub" x="1405" y="621">할당·관리</text>
+
+  <!-- supporting capabilities; separated from request/control arrows -->
+  <rect x="585" y="719" width="972" height="115" rx="22" fill="#19222A" stroke="#3D4A55" stroke-width="2.6"/>
+  <text class="runtime" x="637" y="787">관측·모니터링</text>
+  <line class="thin" x1="935" y1="741" x2="935" y2="811"/>
+  <text class="runtime" x="980" y="787">위험 신호 / RAG</text>
+  <line class="thin" x1="1279" y1="741" x2="1279" y2="811"/>
+  <text class="runtime" x="1322" y="787">배포·검증</text>
+</svg>

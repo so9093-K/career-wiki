@@ -417,7 +417,7 @@ Elasticsearch 기반 로그 추출부터 Feature 생성·저장·재처리까지
 
 Gateway를 API 진입점으로 두고, 모델 추론은 Model Runtime, Runtime start/stop·Main Model 전환·GPU 자원 관리는 Runtime Controller로 분리했다.
 
-![AI 모델 서빙 플랫폼 시스템 구성도](https://raw.githubusercontent.com/so9093-K/On-Premises-LLM-Serving-Platform/bf37e1c925621d88bd8a2dba5c6716f8e7e3733b/assets/ai_model_serving_system_architecture.png)
+![AI 모델 서빙 플랫폼 시스템 구성도](https://raw.githubusercontent.com/so9093-K/On-Premises-LLM-Serving-Platform/e2cebbb6eb68db24cc61c0d165bf92db1d3518a4/assets/ai_model_serving_system_architecture.png)
 
 *그림 17. Gateway와 Model Runtime, Runtime Controller, Risk Signal Service, Observability로 구성한 Serving Platform 구조.*
 
@@ -444,6 +444,8 @@ Prompt Injection·PII·Secret 탐지 결과는 상위 서비스가 사용할 수
 ##### 3. Model Runtime과 Control Plane 운영
 
 논리적인 Main Model ID와 실제 Runtime을 분리하고, 실행 환경과 GPU 자원 상태에 따라 모델 시작·중지·전환을 관리했다. Control Plane에서는 현재 모델 상태를 확인하고 실제 API 응답을 테스트할 수 있도록 했다.
+
+관리형 Main Model 전환은 변경 영향 검토(Plan/Apply), 기존 요청 Drain, Runtime 교체 후 상태·응답 재검증을 거치도록 구성했다. 전환 실패 시 이전 정상 구성으로 복구를 시도하고, 관측·검증되지 않은 실행 상태에서는 요청 Gate를 닫아 추론 요청을 차단했다. 관리형 Linux에서는 GPU 우선 실행과 CPU 복구 정책을 두고, 복구 후 GPU 재전환을 운영자가 검토하도록 했다.
 
 ![Control Plane 채팅 테스트](assets/serving/06_control_plane_chat_test.webp)
 

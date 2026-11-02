@@ -159,7 +159,7 @@
       "title": "On-Premises AI Model Serving Platform",
       "category": "AI/ML Systems · Serving",
       "period": "2026.04 ~ 현재",
-      "summary": "온프레미스 AI 모델을 공통 API로 제공하고 Runtime lifecycle·모델 전환·GPU 자원 관리·Retrieval/Risk·관측·검증/배포를 하나의 Serving Platform으로 구성.",
+      "summary": "다양한 AI 모델을 공통 API로 제공하고, Runtime 실행·전환, GPU 자원 관리, 상태 검증과 실패 복구를 통합한 온프레미스 AI Serving Platform.",
       "tags": [
         "FastAPI",
         "OpenAI-compatible API",
@@ -170,7 +170,7 @@
       ],
       "anchor": "223-on-premises-ai-model-serving-platform",
       "repository": "https://github.com/so9093-K/On-Premises-LLM-Serving-Platform",
-      "cover_asset": "assets/covers/serving_platform_overview.webp"
+      "cover_asset": "assets/covers/serving_platform_overview.svg"
     },
     {
       "id": "manufacturing-anomaly-monitoring",
