@@ -32,7 +32,7 @@
   <rect class="bg" x="0" y="0" width="1600" height="900"/>
   <!-- title / introductory content -->
   <rect x="66" y="60" width="4" height="58" fill="#E2C17B"/>
-  <text class="eyebrow" x="93" y="100">AI / ML SYSTEMS</text>
+  <text class="eyebrow" x="93" y="100">MODEL SERVING &amp; OPERATIONS</text>
   <text class="h1" x="66" y="218">On-Premises</text>
   <text class="h1" x="66" y="312">LLM Serving</text>
   <text class="h1" x="66" y="406">Platform</text>
@@ -103,9 +103,9 @@
 
   <!-- supporting capabilities; separated from request/control arrows -->
   <rect x="585" y="719" width="972" height="115" rx="22" fill="#19222A" stroke="#3D4A55" stroke-width="2.6"/>
-  <text class="runtime" x="637" y="787">관측·모니터링</text>
+  <text class="runtime" text-anchor="middle" x="760" y="787">OpenAI 호환 API</text>
   <line class="thin" x1="935" y1="741" x2="935" y2="811"/>
-  <text class="runtime" x="980" y="787">위험 신호 / RAG</text>
+  <text class="runtime" text-anchor="middle" x="1107" y="787">모델 실행·운영</text>
   <line class="thin" x1="1279" y1="741" x2="1279" y2="811"/>
-  <text class="runtime" x="1322" y="787">배포·검증</text>
+  <text class="runtime" text-anchor="middle" x="1418" y="787">관측·로그 추적</text>
 </svg>
