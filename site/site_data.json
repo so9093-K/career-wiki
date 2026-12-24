@@ -3,30 +3,30 @@
   "profile": {
     "name": "강동혁",
     "role": "Research-minded Applied ML Engineer · Time-Series / Anomaly Detection / ML Systems",
-    "lead": "의료 생체신호, 제조 센서, 보안 행동 로그 등 다양한 현장 데이터의 특성과 품질을 분석하고, 전처리·특징 추출을 거쳐 모델링에 적합한 Feature와 입력 구조를 설계해 왔다. 이를 바탕으로 분류·예측·이상탐지 모델을 개발하고, 결과를 검증·설명해 사람의 판단이나 시스템 활용에 연결하는 것을 중요하게 생각한다.",
-    "journey": "이후 의료 AI에서 fNIRS·ECG·PPG 등 생체신호 분석과 모델 검증을 경험했고, 산업 AIoT의 다변량 시계열 예측·이상탐지와 보안 UEBA로 적용 영역을 확장했다. 최근에는 UEBA와 병행해 반복 실행 가능한 Feature/Data Pipeline을 구축하고, 온프레미스 AI 모델의 API 제공부터 Runtime 제어·모델 운영·관측까지 다루는 Serving Platform으로 개발 범위를 넓히며 데이터·모델·운영 시스템을 잇는 방향으로 역할을 확장하고 있다. 이와 함께 서강대학교 AI·SW대학원 데이터사이언스 석사과정에서 실무와 병행해 AI와 데이터 분석에 대한 연구·학습을 이어가고 있다.",
+    "lead": "의료 생체신호, 제조 센서, 보안 행동 로그 등 다양한 현장 데이터의 특성과 품질을 분석하고, 전처리와 특징 추출을 거쳐 문제에 적합한 모델 입력 구조를 설계해 왔다. 이를 바탕으로 분류·예측·이상탐지 모델을 개발하며, 모델의 성능과 한계를 검증하고 판단 근거를 설명해 실제 의사결정과 시스템 활용에 연결하는 것을 중요하게 생각한다.",
+    "journey": "위즈베라에서는 반복 가능한 ML 데이터 파이프라인과 온프레미스 AI 모델 서빙 플랫폼을 구축하며 데이터 처리부터 모델 실행·운영까지 개발 범위를 확장했다. 서강대학교 AI·SW대학원 데이터사이언스 석사과정에서 통계적 데이터 분석, 시계열 모델링 및 AI 모델 평가에 관한 연구를 이어가고 있다.",
     "hero_summary": [
-      "의료 생체신호에서 제조 시계열·보안 UEBA까지 Applied ML 적용 영역을 넓혀 왔다.",
-      "최근에는 Feature/Data Pipeline과 온프레미스 Serving Platform을 구축하며 데이터·모델·운영을 연결하는 ML Systems 영역으로 역할을 넓히고 있다.",
-      "서강대학교 AI·SW대학원 데이터사이언스 석사과정을 실무와 병행하고 있다."
+      "의생명과학을 전공한 뒤 컴퓨터비전과 생체신호 분석으로 AI 연구개발을 시작했다.",
+      "의료 AI에서 제조 설비와 보안 행동 분석으로 경험을 넓혔다. 위즈베라에서는 데이터 파이프라인과 모델 서빙을 담당했다.",
+      "서강대학교 AI·SW대학원 데이터사이언스 석사과정을 밟고 있다."
     ]
   },
   "capabilities": [
     {
       "title": "Data Analysis & Feature Engineering",
-      "description": "생체신호·산업 센서·보안·사용 로그의 품질·분포와 시간적 변화·행동 패턴을 EDA와 통계적 분석으로 파악하고, 전처리·특징 추출·변환을 거쳐 모델링에 적합한 Feature와 입력 구조를 설계"
+      "description": "누락과 중복을 점검하고 시간대·사용자·설비별로 신호의 변화를 비교해 모델 입력을 설계한다."
     },
     {
       "title": "Classification / Prediction / Anomaly Detection",
-      "description": "의료 분류, 혈압·센서 예측, 제조·보안 이상탐지 등 데이터 특성과 활용 목적에 맞춰 문제를 정의하고 분류·회귀·이상탐지 모델을 설계·개발"
+      "description": "혈압 예측과 인지장애 분류, 설비와 사용자 행동의 이상징후 탐지에 맞춰 예측 대상과 관측 구간을 정한다."
     },
     {
       "title": "Validation & Explainability",
-      "description": "교차검증·독립 테스트로 모델의 일반화 성능을 확인하고, SHAP·LIME·Grad-CAM 등을 활용해 모델의 판단 근거를 분석"
+      "description": "모델이 놓친 사례와 잘못 울린 경보를 따로 평가하고, 판단에 기여한 특징을 원본 신호와 대조한다."
     },
     {
       "title": "ML Pipeline & Serving",
-      "description": "Feature 생성·저장·재처리가 가능한 데이터 파이프라인과 모델 API·Runtime lifecycle·관측·배포 구조를 설계·구현하며, 모델 개발을 반복 가능한 ML Systems로 확장"
+      "description": "지연된 이벤트를 반영해 데이터를 다시 처리하고, 모델을 API로 제공하며 실행 상태와 GPU 사용량을 추적한다."
     }
   ],
   "skills_preview": [
@@ -35,18 +35,16 @@
       "keywords": [
         "Python",
         "Pandas",
-        "SciPy",
-        "Matplotlib",
-        "EDA"
+        "Statistical Analysis",
+        "Feature Engineering"
       ]
     },
     {
       "title": "Time-Series / Anomaly Detection",
       "keywords": [
         "Signal Processing",
-        "Autoencoder",
         "Isolation Forest",
-        "Threshold Optimization"
+        "Anomaly Scoring"
       ]
     },
     {
@@ -55,8 +53,8 @@
         "scikit-learn",
         "TensorFlow / Keras",
         "XGBoost",
-        "Optuna",
-        "SHAP"
+        "SHAP",
+        "LLM Evaluation"
       ]
     },
     {
@@ -64,8 +62,7 @@
       "keywords": [
         "UEBA",
         "Behavior Analytics",
-        "Prompt Injection Detection",
-        "PII / Secret Detection"
+        "AI Risk Analysis"
       ]
     },
     {
@@ -74,8 +71,7 @@
         "Apache Kafka",
         "Elasticsearch",
         "Polars",
-        "DuckDB",
-        "PostgreSQL"
+        "DuckDB"
       ]
     },
     {
@@ -85,8 +81,7 @@
         "ONNX",
         "vLLM",
         "Docker",
-        "Prometheus",
-        "Grafana"
+        "Observability"
       ]
     }
   ],
@@ -94,9 +89,9 @@
   "career": [
     {
       "company": "위즈베라",
-      "period": "2025.08 ~ 현재",
+      "period": "2025.08 ~ 2026.12",
       "role": "AI · 대리",
-      "summary": "사용자 행위·파일·네트워크 보안 로그와 AI 사용 이벤트의 구조·행동 패턴을 분석하고, 사용자·세션·대화·콘텐츠 단위의 분석 구조와 Feature를 구성해 왔다. UEBA에서는 이상 후보와 모델 판단 근거를 실제 로그 행위까지 연결하고, 연계 분석으로 AI 사용·반복 패턴과 이상 구간을 원 이벤트까지 추적했다. 동일 Feature를 반복 생성·재처리할 수 있는 ML/Data Pipeline을 병행해 설계·구현했으며, On-Premises AI Model Serving Platform으로 모델 운영·관측 영역까지 개발 범위를 확장했다."
+      "summary": "사용자별 행동 패턴을 분석해 이상점수에 영향을 준 특징을 찾고, 해당 파일·프로세스·네트워크 이벤트를 추적할 수 있도록 구현했다. AI 사용 기록은 세션과 대화 단위로 분석했다. 과거 적재, 증분 처리, 지연 이벤트 반영, 실패 구간 재실행을 지원하는 데이터 파이프라인을 구축했고, 온프레미스 환경에서 모델 실행·교체와 GPU 자원 관리를 담당하는 서빙 플랫폼을 설계했다."
     },
     {
       "company": "네비웍스",
@@ -136,29 +131,11 @@
       "cover_asset": "assets/covers/ueba_overview.svg"
     },
     {
-      "id": "ml-data-pipeline",
-      "code": "WZ-02",
-      "title": "ML/Data Pipeline",
-      "category": "Security AI · ML Data",
-      "period": "",
-      "summary": "UEBA 이상탐지와 병행해 원천 로그 수집부터 Feature 생성·저장·재처리·학습/추론까지 반복 실행 가능하도록 구성한 Feature/Data Pipeline.",
-      "tags": [
-        "Elasticsearch",
-        "Polars",
-        "DuckDB",
-        "PostgreSQL",
-        "Parquet"
-      ],
-      "anchor": "222-mldata-pipeline",
-      "repository": null,
-      "cover_asset": "assets/covers/ml_data_pipeline_overview.svg"
-    },
-    {
       "id": "on-premise-ai-model-serving-platform",
       "code": "WZ-03",
       "title": "On-Premises AI Model Serving Platform",
       "category": "AI/ML Systems · Serving",
-      "period": "2026.04 ~ 현재",
+      "period": "2026.04 ~ 2026.12",
       "summary": "다양한 AI 모델을 공통 API로 제공하고, Runtime 실행·전환, GPU 자원 관리, 상태 검증과 실패 복구를 통합한 온프레미스 AI Serving Platform.",
       "tags": [
         "FastAPI",
@@ -173,22 +150,20 @@
       "cover_asset": "assets/covers/serving_platform_overview.svg"
     },
     {
-      "id": "manufacturing-anomaly-monitoring",
-      "code": "NB-01",
-      "title": "제조 공정 시계열 이상징후 조기탐지 및 모니터링",
-      "category": "Manufacturing AI",
-      "period": "2024.10.31 ~ 2025.01.31",
-      "summary": "센서 시계열과 SOH 상태 전환을 분석해 사전 이상 구간과 Sliding Window를 구성하고, LSTM-Autoencoder의 재구성 오류와 Threshold로 이상 후보를 선별한 예지보전 PoC.",
+      "id": "industrial-phm",
+      "code": "GR-03",
+      "title": "Industrial PHM Framework",
+      "category": "Graduate Research",
+      "period": "2026.09 ~ 2026.11",
+      "summary": "1인 프로젝트로 전력·진동 신호 수집부터 설비별 이상점수 비교, 상태 전망과 정비 검토 화면까지 구현했다.",
       "tags": [
-        "Multivariate Time-Series",
-        "Label Shifting",
-        "LSTM-Autoencoder",
-        "Attention",
-        "Threshold"
+        "Signal Processing",
+        "Isolation Forest",
+        "OPC UA"
       ],
-      "anchor": "231-제조-공정-시계열-이상징후-조기탐지-및-모니터링",
-      "repository": "https://github.com/so9093-K/multivariate-time-series-anomaly-detection-",
-      "cover_asset": "assets/covers/manufacturing_anomaly_overview.svg"
+      "anchor": "263-industrial-phm-framework",
+      "repository": "https://github.com/so9093-K/industrial-phm-framework",
+      "cover_asset": "assets/phm/monitor.webp"
     },
     {
       "id": "fnirs-amyloid-pet",
@@ -207,6 +182,58 @@
       "anchor": "241-fnirs-기반-아밀로이드-pet-양성-예측",
       "repository": null,
       "cover_asset": "assets/covers/fnirs_pet_overview.svg"
+    },
+    {
+      "id": "review-sentiment",
+      "code": "GR-04",
+      "title": "온라인 쇼핑 리뷰 감성분류에서 LLM과 머신러닝의 성능 비교",
+      "category": "Graduate Research",
+      "period": "2026.12.19 발표",
+      "summary": "네이버 쇼핑 리뷰에서 여섯 모델의 분류 성능과 오류 방향, 추론 비용을 비교했다. 국제e-비즈니스학회 동계학술대회 대상 공동 수상.",
+      "tags": [
+        "LLM Evaluation",
+        "Error Analysis",
+        "Inference Cost"
+      ],
+      "anchor": "264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교",
+      "repository": null,
+      "cover_asset": "assets/research/gr04/errors.png"
+    },
+    {
+      "id": "ml-data-pipeline",
+      "code": "WZ-02",
+      "title": "ML/Data Pipeline",
+      "category": "Security AI · ML Data",
+      "period": "",
+      "summary": "UEBA 이상탐지와 병행해 원천 로그 수집부터 Feature 생성·저장·재처리·학습/추론까지 반복 실행 가능하도록 구성한 Feature/Data Pipeline.",
+      "tags": [
+        "Elasticsearch",
+        "Polars",
+        "DuckDB",
+        "PostgreSQL",
+        "Parquet"
+      ],
+      "anchor": "222-mldata-pipeline",
+      "repository": null,
+      "cover_asset": "assets/covers/ml_data_pipeline_overview.svg"
+    },
+    {
+      "id": "manufacturing-anomaly-monitoring",
+      "code": "NB-01",
+      "title": "제조 공정 시계열 이상징후 조기탐지 및 모니터링",
+      "category": "Manufacturing AI",
+      "period": "2024.10.31 ~ 2025.01.31",
+      "summary": "센서 시계열과 SOH 상태 전환을 분석해 사전 이상 구간과 Sliding Window를 구성하고, LSTM-Autoencoder의 재구성 오류와 Threshold로 이상 후보를 선별한 예지보전 PoC.",
+      "tags": [
+        "Multivariate Time-Series",
+        "Label Shifting",
+        "LSTM-Autoencoder",
+        "Attention",
+        "Threshold"
+      ],
+      "anchor": "231-제조-공정-시계열-이상징후-조기탐지-및-모니터링",
+      "repository": "https://github.com/so9093-K/multivariate-time-series-anomaly-detection-",
+      "cover_asset": "assets/covers/manufacturing_anomaly_overview.svg"
     },
     {
       "id": "ecg-ppg-bp-analysis",
@@ -235,7 +262,7 @@
       "title": "제1회 신약개발 AI 경진대회",
       "category": "Competition",
       "period": "2023.08 ~ 2023.09",
-      "summary": "SMILES를 RDKit descriptor·fingerprint로 변환하고 HLM·MLM별 Feature 조합과 Voting ensemble을 7-Fold CV로 검증한 DACON 프로젝트. 공식 리더보드 46위·상위 6%대.",
+      "summary": "SMILES를 RDKit descriptor·fingerprint로 변환하고 HLM·MLM별 Feature 조합과 Voting ensemble을 7-Fold CV로 검증한 DACON 프로젝트. 공식 리더보드 46위·상위 6~7%.",
       "tags": [
         "SMILES",
         "RDKit",
@@ -247,7 +274,7 @@
       "anchor": "제1회-신약개발-ai-경진대회",
       "repository": null,
       "cover_asset": null,
-      "result": "46위 · 상위 6%대 · Final Score 28.19686"
+      "result": "46위 · 상위 6~7% · Final Score 28.19686"
     },
     {
       "id": "jeju-traffic-competition",
@@ -269,16 +296,17 @@
       "result": "63위 · 상위 8%대 · Final Score 3.14746"
     }
   ],
-  "project_count": 16,
+  "project_count": 18,
   "publications": [
     {
-      "year": "2022",
-      "title": "Classification of Alzheimer’s disease stage using machine learning for left and right oxygenation difference signals in the prefrontal cortex: a patient-level, single-group, diagnostic interventional trial",
-      "summary": "전전두엽 좌·우 산소화 차이 신호와 머신러닝을 이용해 Alzheimer’s disease stage 분류를 다룬 연구.",
-      "journal": "European Review for Medical and Pharmacological Sciences",
-      "authors": "D. Kang · 제3저자 · 전전두엽 좌·우 산소화 차이 신호와 머신러닝을 이용해 Alzheimer’s disease stage 분류를 다룬 연구.",
-      "author": "D. Kang · 제3저자",
-      "url": "https://www.europeanreview.org/article/30122"
+      "year": "2026",
+      "title": "생성형 AI(LLM)와 전통 머신러닝의 온라인 쇼핑 리뷰 감성분류 성능 비교",
+      "summary": "같은 리뷰에서 여섯 모델의 분류 성능과 부정 리뷰 누락, 처리 시간 및 비용을 비교했다.",
+      "journal": "국제e-비즈니스학회 동계학술대회 · 2026.12.19",
+      "authors": "서강대학교 4인 공동 연구 · 같은 리뷰에서 여섯 모델의 분류 성능과 부정 리뷰 누락, 처리 시간 및 비용을 비교했다.",
+      "author": "서강대학교 4인 공동 연구",
+      "award": "신진학자 논문 발표 대상",
+      "url": "portfolio.html#264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교"
     },
     {
       "year": "2023",
@@ -287,7 +315,18 @@
       "journal": "European Review for Medical and Pharmacological Sciences",
       "authors": "D. Kang · 제3저자 · fNIRS 시계열 특징 추출과 딥러닝 성능 비교를 통해 Alzheimer’s-related mild cognitive impairment 분류를 다룬 연구.",
       "author": "D. Kang · 제3저자",
+      "award": "",
       "url": "https://www.europeanreview.org/article/33153"
+    },
+    {
+      "year": "2022",
+      "title": "Classification of Alzheimer’s disease stage using machine learning for left and right oxygenation difference signals in the prefrontal cortex: a patient-level, single-group, diagnostic interventional trial",
+      "summary": "전전두엽 좌·우 산소화 차이 신호와 머신러닝을 이용해 Alzheimer’s disease stage 분류를 다룬 연구.",
+      "journal": "European Review for Medical and Pharmacological Sciences",
+      "authors": "D. Kang · 제3저자 · 전전두엽 좌·우 산소화 차이 신호와 머신러닝을 이용해 Alzheimer’s disease stage 분류를 다룬 연구.",
+      "author": "D. Kang · 제3저자",
+      "award": "",
+      "url": "https://www.europeanreview.org/article/30122"
     }
   ],
   "education": [
@@ -311,7 +350,6 @@
   "links": {
     "profile": {
       "github": "https://github.com/so9093-K",
-      "notion": "https://soyanchan.notion.site/ML-Engineer-30f3ca337c32803aac22e1a4305872db",
       "dacon": "https://dacon.io/myprofile/415766/home"
     },
     "repositories": [
@@ -322,6 +360,10 @@
       {
         "name": "On-Premises AI Model Serving Platform",
         "url": "https://github.com/so9093-K/On-Premises-LLM-Serving-Platform"
+      },
+      {
+        "name": "Industrial PHM Framework",
+        "url": "https://github.com/so9093-K/industrial-phm-framework"
       },
       {
         "name": "Multivariate Time-Series Anomaly Detection",

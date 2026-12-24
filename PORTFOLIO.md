@@ -2,11 +2,13 @@
 
 **Research-minded Applied ML Engineer · Time-Series / Anomaly Detection / ML Systems**
 
-의료 생체신호, 제조 센서, 보안 행동 로그 등 **다양한 현장 데이터의 특성과 품질을 분석하고, 전처리·특징 추출을 거쳐 모델링에 적합한 Feature와 입력 구조를 설계해 왔다.** 이를 바탕으로 분류·예측·이상탐지 모델을 개발하고, **결과를 검증·설명해 사람의 판단이나 시스템 활용에 연결하는 것**을 중요하게 생각한다.
+의료 생체신호, 제조 센서, 보안 행동 로그 등 **다양한 현장 데이터의 특성과 품질을 분석하고, 전처리와 특징 추출을 거쳐 문제에 적합한 모델 입력 구조를 설계해 왔다.** 이를 바탕으로 분류·예측·이상탐지 모델을 개발하며, **모델의 성능과 한계를 검증하고 판단 근거를 설명해 실제 의사결정과 시스템 활용에 연결하는 것**을 중요하게 생각한다.
 
-조선대학교 의생명과학과를 졸업한 뒤 한국과학기술정보연구원(KISTI)의 과학기술 빅데이터 분석가 양성과정과 스마트미디어인재개발원의 지능형 빅데이터 서비스 개발자 과정을 이수하며 Python, 데이터 분석, 머신러닝·딥러닝 기반의 AI 개발 역량을 쌓았다.
+조선대학교 의생명과학과를 졸업한 뒤 한국과학기술정보연구원(KISTI)의 과학기술 빅데이터 분석가 양성과정과 스마트미디어인재개발원의 지능형 빅데이터 서비스 개발자 과정을 이수하며 데이터 분석과 머신러닝·딥러닝 기반의 AI 개발 역량을 쌓았다.
 
-이후 의료 AI에서 fNIRS·ECG·PPG 등 생체신호 분석과 모델 검증을 경험했고, 산업 AIoT의 다변량 시계열 예측·이상탐지와 보안 UEBA로 적용 영역을 확장했다. 최근에는 **UEBA와 병행해 반복 실행 가능한 Feature/Data Pipeline을 구축하고, 온프레미스 AI 모델의 API 제공부터 Runtime 제어·모델 운영·관측까지 다루는 Serving Platform으로 개발 범위를 넓히며 데이터·모델·운영 시스템을 잇는 방향으로 역할을 확장**하고 있다. 이와 함께 **서강대학교 AI·SW대학원 데이터사이언스 석사과정에서 실무와 병행해 AI와 데이터 분석에 대한 연구·학습을 이어가고 있다.**
+컴퓨터비전과 생체신호 연구개발을 시작으로 의료 AI 분야에서 fNIRS·ECG·PPG 기반 신호 분석, 모델 개발 및 검증을 경험했다. 이후 산업 AIoT의 다변량 시계열 예측·이상탐지와 보안 분야의 사용자 행동 분석 및 UEBA로 적용 영역을 넓혀 왔다.
+
+위즈베라에서는 **반복 가능한 ML 데이터 파이프라인과 온프레미스 AI 모델 서빙 플랫폼을 구축하며 데이터 처리부터 모델 실행·운영까지 개발 범위를 확장**했다. **서강대학교 AI·SW대학원 데이터사이언스 석사과정에서 통계적 데이터 분석, 시계열 모델링 및 AI 모델 평가에 관한 연구를 이어가고 있다.**
 
 ---
 
@@ -39,6 +41,8 @@
   - [2.6 대학원 연구](#26-대학원-연구)
     - [2.6.1 ECG·PPG 기반 혈압 설명 및 예측 분석](#261-ecgppg-기반-혈압-설명-및-예측-분석)
     - [2.6.2 서울시 공공급속 전기차 충전소 이용 영향요인 분석](#262-서울시-공공급속-전기차-충전소-이용-영향요인-분석)
+    - [2.6.3 Industrial PHM Framework](#263-industrial-phm-framework)
+    - [2.6.4 온라인 쇼핑 리뷰 감성분류에서 LLM과 머신러닝의 성능 비교](#264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교)
   - [2.7 경진대회 프로젝트](#27-경진대회-프로젝트)
     - [제1회 신약개발 AI 경진대회](#제1회-신약개발-ai-경진대회)
     - [제주도 도로 교통량 예측 AI 경진대회](#제주도-도로-교통량-예측-ai-경진대회)
@@ -49,9 +53,10 @@
     - [잡초·병충해 판별 애플리케이션](#잡초병충해-판별-애플리케이션)
     - [수화 번역 시스템](#수화-번역-시스템)
     - [미세먼지 데이터 분석 기반 비즈니스 솔루션](#미세먼지-데이터-분석-기반-비즈니스-솔루션)
-- [3. 연구 및 논문](#3-연구-및-논문)
+- [3. 연구 및 학술 성과](#3-연구-및-학술-성과)
   - [3.1 2022](#31-2022)
   - [3.2 2023](#32-2023)
+  - [3.3 2026 동계학술대회 대상](#33-2026-동계학술대회-대상)
 - [4. 학력](#4-학력)
   - [서강대학교 AI·SW대학원](#서강대학교-aisw대학원)
   - [조선대학교](#조선대학교)
@@ -88,14 +93,15 @@
 | 2020–2021 | Computer Vision · Biosignal | YOLO 낙상감지 · BCG 기반 생체신호 예측 |
 | 2021–2024 | Medical AI · XAI | fNIRS/PET 예측 · PPG/ART 혈압 추정·이상탐지<br>XAI/독립 검증 · 식약처 인허가 |
 | 2024–2025 | Industrial AI · Time-Series | 센서 분석 API · 시계열 예측·이상탐지 · 예지보전 |
-| 2025–현재 | Security AI · Behavior Analytics · ML Systems | UEBA 이상탐지 · Behavior Analytics<br>Feature/Data Pipeline · On-Premises AI Model Serving Platform |
+| 2025–2026 | Security AI · Behavior Analytics · ML Systems | UEBA 이상탐지 · Behavior Analytics<br>Feature/Data Pipeline · On-Premises AI Model Serving Platform |
+| 2026–현재 | 대학원 연구 | 설비 상태 분석 · 모델 평가 · 온라인 쇼핑 리뷰 감성분류 공동 연구로 학술대회 대상 |
 
 ### 핵심 역량
 
-- **Data Analysis & Feature Engineering:** 생체신호·산업 센서·보안·사용 로그의 품질·분포와 시간적 변화·행동 패턴을 EDA와 통계적 분석으로 파악하고, 전처리·특징 추출·변환을 거쳐 모델링에 적합한 Feature와 입력 구조를 설계
-- **Classification / Prediction / Anomaly Detection:** 의료 분류, 혈압·센서 예측, 제조·보안 이상탐지 등 데이터 특성과 활용 목적에 맞춰 문제를 정의하고 분류·회귀·이상탐지 모델을 설계·개발
-- **Validation & Explainability:** 교차검증·독립 테스트로 모델의 일반화 성능을 확인하고, SHAP·LIME·Grad-CAM 등을 활용해 모델의 판단 근거를 분석
-- **ML Pipeline & Serving:** Feature 생성·저장·재처리가 가능한 데이터 파이프라인과 모델 API·Runtime lifecycle·관측·배포 구조를 설계·구현하며, 모델 개발을 반복 가능한 ML Systems로 확장
+- **Data Analysis & Feature Engineering:** 누락과 중복을 점검하고 시간대·사용자·설비별로 신호의 변화를 비교해 모델 입력을 설계한다.
+- **Classification / Prediction / Anomaly Detection:** 혈압 예측과 인지장애 분류, 설비와 사용자 행동의 이상징후 탐지에 맞춰 예측 대상과 관측 구간을 정한다.
+- **Validation & Explainability:** 모델이 놓친 사례와 잘못 울린 경보를 따로 평가하고, 판단에 기여한 특징을 원본 신호와 대조한다.
+- **ML Pipeline & Serving:** 지연된 이벤트를 반영해 데이터를 다시 처리하고, 모델을 API로 제공하며 실행 상태와 GPU 사용량을 추적한다.
 
 ---
 
@@ -103,10 +109,10 @@
 
 ### 1.1 위즈베라
 
-**기간:** 2025.08 ~ 현재  
+**기간:** 2025.08 ~ 2026.12  
 **직무:** AI · 대리
 
-사용자 행위·파일·네트워크 보안 로그와 AI 사용 이벤트의 구조·행동 패턴을 분석하고, 사용자·세션·대화·콘텐츠 단위의 분석 구조와 Feature를 구성해 왔다. UEBA에서는 이상 후보와 모델 판단 근거를 실제 로그 행위까지 연결하고, 연계 분석으로 AI 사용·반복 패턴과 이상 구간을 원 이벤트까지 추적했다. **동일 Feature를 반복 생성·재처리할 수 있는 ML/Data Pipeline을 병행해 설계·구현**했으며, **On-Premises AI Model Serving Platform**으로 모델 운영·관측 영역까지 개발 범위를 확장했다.
+사용자별 행동 패턴을 분석해 이상점수에 영향을 준 특징을 찾고, 해당 파일·프로세스·네트워크 이벤트를 추적할 수 있도록 구현했다. AI 사용 기록은 세션과 대화 단위로 분석했다. **과거 적재, 증분 처리, 지연 이벤트 반영, 실패 구간 재실행**을 지원하는 데이터 파이프라인을 구축했고, 온프레미스 환경에서 모델 실행·교체와 GPU 자원 관리를 담당하는 서빙 플랫폼을 설계했다.
 
 **관련 프로젝트**
 - [네트워크·행위 기반 UEBA 이상탐지](#221-네트워크행위-기반-ueba-이상탐지)
@@ -155,7 +161,7 @@ YOLO/Darknet 기반 실시간 낙상 감지에서 데이터 수집·라벨링, B
 - **[UEBA 이상탐지](#221-네트워크행위-기반-ueba-이상탐지)** · 2025.09 ~ 2026.04 — 보안 행동 로그의 사용자별 패턴을 분석해 Feature를 구성하고, 이상 후보와 모델 판단 근거를 실제 행위까지 연결
   - ↳ **AI 사용·행동 분석** — AI 사용 이벤트를 사용자·세션·대화·콘텐츠 단위로 재구성하고, 사용·반복 패턴과 이상 구간을 실제 이벤트까지 추적
   - ↳ **[ML/Data Pipeline](#222-mldata-pipeline) · UEBA와 병행** — 같은 Feature 규칙으로 과거 적재·증분 처리·재처리가 가능한 데이터 흐름 설계·구현
-- **[On-Premises AI Model Serving Platform](#223-on-premises-ai-model-serving-platform)** · 2026.04 ~ 현재 — AI 모델을 공통 API로 제공하고 Runtime 실행·전환·자원 관리·관측과 검증·배포를 하나의 온프레미스 플랫폼으로 구성
+- **[On-Premises AI Model Serving Platform](#223-on-premises-ai-model-serving-platform)** · 2026.04 ~ 2026.12 — AI 모델을 공통 API로 제공하고 Runtime 실행·전환·자원 관리·관측과 검증·배포를 하나의 온프레미스 플랫폼으로 구성
 
 **Industrial AI**
 - **[제조 시계열 이상징후 조기탐지](#231-제조-공정-시계열-이상징후-조기탐지-및-모니터링)** · 2024.10.31 ~ 2025.01.31 — 센서 변화와 SOH 상태 전환을 분석해 사전 이상 구간과 입력 Window를 구성하고, 이상 후보를 실시간 모니터링까지 연결
@@ -165,11 +171,13 @@ YOLO/Darknet 기반 실시간 낙상 감지에서 데이터 수집·라벨링, B
 - **[PPG 기반 혈압 추정·이상탐지](#242-ppg-기반-art-혈압-추정-및-생체신호-이상탐지)** · 2022.01.03 ~ 2022.04.29 — 신호 품질을 정리해 혈압 추정 입력을 개선하고 이상 구간 선별을 탐지 문제로 확장
 
 **Vision AI**
-- **[YOLO 실시간 낙상 감지](#251-yolo-기반-실시간-낙상-감지)** · 2020.09.01 ~ 2020.12.31 — 약 2만 장의 라벨·Bounding Box 품질을 재검토하고 재학습해 탐지 성능 개선
+- **[YOLO 실시간 낙상 감지](#251-yolo-기반-실시간-낙상-감지)** · 2020.09.01 ~ 2020.12.31 — YOLOv2·YOLOv3의 학습 이미지 약 2만 장에서 라벨과 객체 영역을 점검해 검출 성능 개선
 
 **Graduate Research**
 - **[ECG·PPG 기반 혈압 분석](#261-ecgppg-기반-혈압-설명-및-예측-분석)** · 2026.04 ~ 2026.05 — 신호·혈압의 분포와 관계를 통계적으로 분석하고, 수치 예측 한계를 확인한 뒤 위험 상태 선별 가능성을 평가
 - **[서울시 공공급속 전기차 충전소 이용 영향요인 분석](#262-서울시-공공급속-전기차-충전소-이용-영향요인-분석)** · 2026.05 ~ 2026.06 — 425개 행정동×20개월 패널을 구성하고, EDA를 바탕으로 충전시설·시설유형·지역 수요환경과 실제 충전이용의 관련성을 통계적으로 분석
+- **[Industrial PHM Framework](#263-industrial-phm-framework)** · 2026.09 ~ 2026.11 · 1인 프로젝트 — 설비별 진동과 전력 변화를 비교하고 점검 근거를 기록하는 시스템
+- **[LLM과 머신러닝의 리뷰 감성분류 성능 비교](#264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교)** · 2026.12.19 발표 — 국제e-비즈니스학회 대상 · 여섯 모델의 성능, 부정 리뷰 누락, 추론 비용 비교
 
 ---
 
@@ -403,7 +411,7 @@ Elasticsearch 기반 로그 추출부터 Feature 생성·저장·재처리까지
 <summary><strong>2.2.3 On-Premises AI Model Serving Platform</strong></summary>
 
 
-**기간:** 2026.04 ~ 현재
+**기간:** 2026.04 ~ 2026.12
 
 - **목표:** 여러 AI 모델의 API·Runtime·자원 관리를 공통화해 모델 추가·전환에 따른 서비스·운영 복잡도를 줄이는 Serving Platform 구성
 - **담당 범위:** 시스템 설계 · API Gateway · Runtime/Model 운영 · GPU 자원 관리 · Observability
@@ -760,7 +768,7 @@ XAI 결과로 모델 출력에 영향을 준 특징과 시간 구간을 시각�
 
 ##### 성과 및 관련 연구
 
-fNIRS 생체신호의 특징·모델 입력 설계부터 분류 모델 개발, XAI, 교차검증 및 독립 테스트까지 수행했다. 연구·검증 결과를 의료기기 성능평가 및 규제 대응 자료로 연계했으며, 관련 fNIRS/Alzheimer 연구 논문 2편에 제3저자로 참여했다. Random Forest 기반 특징 연구와 시계열 특징·딥러닝 비교 연구를 통해 모델 입력과 분류 방법을 확장했으며, 관련 논문 정보는 [연구 및 논문](#3-연구-및-논문)에 정리했다.
+fNIRS 생체신호의 특징·모델 입력 설계부터 분류 모델 개발, XAI, 교차검증 및 독립 테스트까지 수행했다. 연구·검증 결과를 의료기기 성능평가 및 규제 대응 자료로 연계했으며, 관련 fNIRS/Alzheimer 연구 논문 2편에 제3저자로 참여했다. Random Forest 기반 특징 연구와 시계열 특징·딥러닝 비교 연구를 통해 모델 입력과 분류 방법을 확장했으며, 관련 논문 정보는 [연구 및 학술 성과](#3-연구-및-학술-성과)에 정리했다.
 
 ##### 주요 기술
 
@@ -830,9 +838,9 @@ ECG·PPG·ART 생체신호의 품질 분석과 Filtering을 수행하고, 정제
 <summary><strong>Vision AI와 Biosignal 연구개발</strong></summary>
 
 
-소프트웨어융합연구소에서는 컴퓨터비전과 생체신호 기반 AI 모델 연구·개발을 수행했다. Vision AI에서는 YOLO/Darknet 기반 낙상 감지 모델의 데이터 라벨·Bounding Box 품질을 개선하고 모델 학습·성능 검증을 수행했으며, 생체신호 연구에서는 BCG 데이터를 분석하고 MLP/ML 기반 만성질환·혈당 예측 프로토타입을 개발했다.
+소프트웨어융합연구소에서는 컴퓨터비전과 생체신호 기반 AI 모델 연구·개발을 수행했다. Vision AI에서는 YOLOv2·YOLOv3(Darknet) 기반 낙상 감지 모델의 데이터 라벨·Bounding Box 품질을 개선하고 모델 학습·성능 검증을 수행했으며, 생체신호 연구에서는 BCG 데이터를 분석하고 MLP/ML 기반 만성질환·혈당 예측 프로토타입을 개발했다.
 
-- **Vision AI:** CCTV/영상 스트림 · YOLO/Darknet · Label/Bounding Box Quality · mAP · TTA V&V
+- **Vision AI:** CCTV/영상 스트림 · YOLOv2·YOLOv3(Darknet) · Label/Bounding Box Quality · mAP · TTA V&V
 - **Biosignal AI:** BCG · 집단별 특징 비교 · MLP/ML 예측 프로토타입
 
 ##### BCG 생체신호 분석 및 예측 프로토타입
@@ -853,8 +861,8 @@ ECG·PPG·ART 생체신호의 품질 분석과 Filtering을 수행하고, 정제
 
 - **목표:** 낙상/정상 라벨과 Bounding Box 품질을 정비해 실시간 Object Detection 성능을 안정화
 - **데이터:** 약 2만 장 규모의 CCTV/영상 이미지와 낙상·정상 Bounding Box 라벨
-- **담당 범위:** 데이터 분석 · 라벨/Bounding Box 품질 점검 · YOLO/Darknet 학습 · 성능 검증
-- **주요 결과:** 내부 검증 mAP 약 60~70% 수준에서 라벨 품질 재검토·재학습 후 95%; TTA V&V 검증으로 연결
+- **담당 범위:** 데이터 분석 · 라벨/Bounding Box 품질 점검 · YOLOv2·YOLOv3(Darknet) 학습 · 성능 검증
+- **주요 결과:** 라벨 정비와 재학습으로 내부 검증 mAP 약 60~70% → 95% 개선 후 TTA V&V 검증 연계
 - **개발·검증 흐름:** `Data/Label QA → YOLO Training → Detection → mAP Validation → TTA V&V`
 
 ##### 배경 및 문제 정의
@@ -876,7 +884,7 @@ ECG·PPG·ART 생체신호의 품질 분석과 Filtering을 수행하고, 정제
 
 ##### 모델 학습과 검출 흐름
 
-`CCTV/영상 프레임 → Bounding Box · Class Label → YOLO/Darknet 학습 → 낙상/정상 객체 검출 → mAP 검증 → TTA V&V`
+`CCTV/영상 프레임 → Bounding Box · Class Label → YOLOv2·YOLOv3(Darknet) 학습 → 낙상/정상 객체 검출 → mAP 검증 → TTA V&V`
 
 Darknet 기반 YOLO 모델을 학습하고 OpenCV/PIL로 이미지 전처리와 검출 결과를 처리했다. 라벨 수정 전후 모델을 다시 학습해 낙상/정상 검출 성능을 비교했다.
 
@@ -888,7 +896,9 @@ Darknet 기반 YOLO 모델을 학습하고 OpenCV/PIL로 이미지 전처리와 
 
 ##### 성과 및 결과
 
-약 2만 장의 이미지 데이터에서 Label·Bounding Box 품질을 점검·수정하고 YOLO/Darknet 모델을 재학습했다. 내부 검증 기준 mAP를 기존 약 60~70% 수준에서 **95%**로 개선했으며, 결과를 TTA V&V 검증 단계로 연결했다. 개발 결과는 이후 지역 병원 시스템 적용 사례로 이어졌다.
+약 2만 장의 이미지 데이터에서 Label·Bounding Box 품질을 점검·수정하고 YOLOv2·YOLOv3(Darknet) 모델을 재학습했다. 내부 검증 기준 mAP를 기존 약 60~70% 수준에서 **95%**로 개선했으며, 결과를 TTA V&V 검증 단계로 연결했다. 개발 결과는 이후 지역 병원 시스템 적용 사례로 이어졌다.
+
+당시 Darknet 기본 설정을 사용한 점을 바탕으로 평가 기준을 `mAP@0.5`로 추정했다.
 
 ##### 적용 범위
 
@@ -896,7 +906,7 @@ Darknet 기반 YOLO 모델을 학습하고 OpenCV/PIL로 이미지 전처리와 
 
 ##### 주요 기술
 
-`Darknet` · `YOLO` · `OpenCV` · `PIL` · `Object Detection` · `Bounding Box` · `Label Quality` · `mAP` · `TTA V&V`
+`Darknet` · `YOLOv2` · `YOLOv3` · `OpenCV` · `PIL` · `Object Detection` · `Bounding Box` · `Label Quality` · `mAP` · `TTA V&V`
 
 ---
 
@@ -1064,6 +1074,127 @@ Two-part model의 1단계에서는 전체 8,500개 행정동-월을 대상으로
 
 </details>
 
+<details id="263-industrial-phm-framework">
+<summary><strong>2.6.3 Industrial PHM Framework</strong></summary>
+
+
+**기간:** 2026.09 ~ 2026.11\
+**과정:** 서강대학교 AI·SW대학원 · 생성형 AI와 파이썬 데이터 분석\
+**구성:** 1인 프로젝트 · [GitHub](https://github.com/so9093-K/industrial-phm-framework) · [연구 기록](https://github.com/so9093-K/industrial-phm-framework/tree/main/docs/research)
+
+- **목표:** 설비별 상태 변화를 관측하고 점검이 필요한 신호와 판단 근거를 함께 제시
+- **데이터:** XJTU-SY·IMS 베어링 진동, AI-Hub 전력설비 센서, MIMII DUE 기계음
+- **담당 범위:** 데이터 수집·정제, 신호 분석, 이상탐지 실험, 모니터링 화면과 AI 해설 구현
+- **연구 결과:** 설비에 따라 이상점수와 수명 진행의 관계가 달라져 설비별 초기 기록을 비교 기준으로 채택했다.
+
+##### 설비 모니터링과 정비 검토
+
+[![설비 모니터링에서 변화 조사, AI 질의, 정비 검토로 이어지는 데모](assets/phm/monitor.webp)](assets/phm/flow.mp4)
+
+[전체 데모 · 37초](assets/phm/flow.mp4) · [진동 주파수](assets/phm/bearing-spectrum.mp4) · [이상점수](assets/phm/bearing-anomaly.mp4) · [상태 전망](assets/phm/bearing-outlook.mp4) · [공기압축기](assets/phm/compressor.mp4)
+
+##### 설비가 달라졌을 때의 모델 평가
+
+다른 베어링으로 학습한 Isolation Forest를 학습에서 제외한 설비에 적용했다. 이상점수가 수명시험 후반으로 갈수록 높아지는지 알아보기 위해 측정 순서와 점수의 스피어만 순위상관을 계산했다.
+
+| 수명시험 기록 | 순위상관 ρ |
+|---|---:|
+| XJTU-SY 1_1 | 0.85 |
+| XJTU-SY 2_1 | 0.55 |
+| XJTU-SY 3_1 | 0.02 |
+| IMS 시험 2에서 학습 후 시험 3에 적용 | 평균 −0.08 |
+
+같은 데이터셋에서도 베어링에 따라 관계가 거의 사라졌다. 별도의 기계음 데이터인 MIMII DUE에서도 운전 조건이 바뀌면 이상 분류 ROC AUC가 0.55에 그쳤다. 이런 차이를 고려해 각 기록의 처음 30%를 비교 구간으로 삼고, 사용자가 원신호와 점수 변화를 함께 살펴볼 수 있도록 했다.
+
+##### 신호가 달라진 구간을 찾는 방법
+
+- **진동** — XJTU-SY 1_1에서 수평 진동의 800~1,594 Hz 대역 비중이 17.5%에서 63.5%로 증가했다. 파형과 주파수 분포를 함께 비교해 변화가 집중된 대역을 찾았다.
+- **전력** — AI-Hub 공기압축기 기록 72개 중 50개에서 R상 전류가 고조파 항목에도 그대로 기록된 구간을 확인했다. 해당 구간의 중복값은 결측으로 처리해 동일한 신호가 두 번 반영되는 것을 막았다.
+
+##### 관측에서 정비 검토까지
+
+[![CSV·OPC UA 수집, DuckLake 저장, 시계열 분석, 웹과 판단 기록의 구성도](assets/phm/system-architecture.png)](assets/phm/system-architecture.png)
+
+CSV 파일과 OPC UA 수집 데이터를 정규화해 설비별 이력으로 저장한다. 웹에서 변화 구간을 선택하면 이전 구간과의 차이, 이상점수, 관리 기준까지 남은 여유를 확인할 수 있다. AI 해설은 저장된 분석 결과를 바탕으로 답하며, 사용자는 검토 근거와 판단을 메모로 남긴다.
+
+##### 연구의 한계
+
+기준 도달 시간은 최근 변화 속도가 이어진다는 가정에 따른 추정치다. 실제 고장 시점을 확정할 수 없으며, 로컬 단일 사용자 환경에서 정비 검토를 돕는 용도로 구현했다.
+
+---
+
+</details>
+
+<details id="264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교">
+<summary><strong>2.6.4 온라인 쇼핑 리뷰 감성분류에서 LLM과 머신러닝의 성능 비교</strong></summary>
+
+
+**발표일:** 2026.12.19\
+**과정:** 서강대학교 AI·SW대학원\
+**구성:** 4인 공동 연구 · **역할:** 팀원
+
+- **목표:** 쇼핑 리뷰 감성분류에서 기존 머신러닝을 LLM으로 대체할 가치가 있는지 평가
+- **데이터:** 네이버 쇼핑 리뷰 200,000건 · 정제 후 199,978건 · 공통 평가 19,998건
+- **분석:** 지도학습 분류기 3종과 제로샷 LLM 3종의 Macro-F1, 감성별 재현율, 처리 시간과 비용 비교
+- **연구 결과:** GPT-6 Luna의 Macro-F1은 Linear SVM보다 2.07%p 높았다. Gemma 4는 전체 점수가 개선됐지만 부정 리뷰를 더 많이 놓쳤다.
+- **수상:** [국제e-비즈니스학회 동계학술대회 신진학자 논문 발표 대상](#33-2026-동계학술대회-대상)
+
+##### LLM, 정말 도입할 가치가 있을까?
+
+[![이커머스 AI 시장 전망과 국내 쇼핑 플랫폼의 도입 사례, 소상공인의 도입 비용 부담](assets/research/gr04/background.png)](assets/research/gr04/background.png)
+
+##### 데이터 구성과 평가 설계
+
+네이버 쇼핑 리뷰 20만 건 중 같은 문장에 상반된 라벨이 붙은 11개 그룹 22건을 제외했다. 나머지 199,978건을 문장 그룹 단위로 학습·검증·평가에 8:1:1로 배분해 분할 간 중복을 없앴다. 별점 1~2점은 부정, 4~5점은 긍정으로 정의했다. 원본에는 3점 리뷰가 없다.
+
+TF-IDF 특징을 학습한 분류기 세 종과, 별도 추가 학습 없이 고정된 지시문으로 리뷰별 한 번씩 분류한 LLM 세 종을 동일한 19,998건에서 평가했다. 출력 실패도 오답에 포함했다.
+
+##### 모델별 성능과 통계 검정
+
+[![공통 평가셋의 모델별 Macro-F1과 감성분류 성능표](assets/research/gr04/scores.png)](assets/research/gr04/scores.png)
+
+*가로축은 90%부터 시작한다. Linear SVM은 92.19%, GPT-6 Luna는 94.26%를 기록했다.*
+
+같은 리뷰에서 두 모델의 정오가 엇갈린 경우를 McNemar 검정으로 비교하고 다섯 번의 비교에 Holm 보정을 적용했다. Luna만 맞힌 리뷰는 776건, SVM만 맞힌 리뷰는 362건이었다. 두 모델의 정오 차이는 유의했고(p < 0.001), 부트스트랩 1,000회로 추정한 Macro-F1 차이의 95% 신뢰구간은 +1.76~+2.43%p였다.
+
+![같은 리뷰에서 SVM만 맞힌 362건과 Luna만 맞힌 776건을 비교하는 McNemar 검정](assets/research/gr04/mcnemar.gif)
+
+##### 오분류 방향과 부정 리뷰 누락
+
+부정 리뷰 10,003건에서 Gemma 4의 재현율은 89.9%, SVM은 92.4%였다. **Gemma 4는 전체 Macro-F1이 0.64%p 높았지만 부정 리뷰를 253건 더 놓쳤다.**
+
+[![감성별 재현율을 비교한 여섯 모델의 막대그래프](assets/research/gr04/recall.png)](assets/research/gr04/recall.png)
+[![오류 방향별 건수. 부정을 긍정으로 분류한 사례는 SVM 757건, Gemma 4 1,010건](assets/research/gr04/errors.png)](assets/research/gr04/errors.png)
+
+같은 별점 4점이라도 한 문장 안에 만족과 불편이 함께 나타났다. 첫 사례에서는 SVM만, 두 번째 사례에서는 Luna만 별점 라벨과 일치했다.
+
+![제품을 펼치고 접을 때의 사용 편의에 대해 긍정과 부정 표현이 섞인 사례](assets/research/gr04/case17.gif)
+![가성비와 바퀴 고정에 대한 평가가 섞인 사례](assets/research/gr04/case18.gif)
+
+##### 처리 시간과 추론 비용
+
+[![모델별 리뷰 처리 시간, 1만 건당 비용, 성능과 비용의 관계](assets/research/gr04/efficiency.png)](assets/research/gr04/efficiency.png)
+
+*처리 시간은 평가셋 전체, 비용은 리뷰 1만 건 기준이다.*
+
+![평가 리뷰 19,998건을 처리한 여섯 모델의 소요 시간 비교](assets/research/gr04/runtime.gif)
+
+평가셋 처리에 SVM은 0.6초, Gemma 4는 약 20분, gpt-oss는 약 6.5시간, Luna는 약 6.9시간이 걸렸다. ML은 학습을 제외한 일괄 예측, LLM은 개별 요청의 누적 시간이다. 이 결과는 해당 실험 구성의 처리 부담을 보여 주며, 배포 환경에 따라 달라질 수 있다.
+
+리뷰 1만 건 기준 Luna는 API 단가로 약 0.21달러였다. GPU 시간당 1달러를 가정한 로컬 추정 비용은 Gemma 4 약 0.16달러, gpt-oss 약 3.27달러였다. 과금 기준이 달라 비용만으로 순위를 매기기 어렵다.
+
+##### 결론과 시사점
+
+[![모델별 성능·오류·처리 효율 비교와 활용 방안. 소비자는 단점 탐색, 판매자는 불만 선별, 플랫폼은 리뷰 요약의 부정 정보 누락 점검, 도입 담당자는 업무별 모델 선정에 활용](assets/research/gr04/implications.png)](assets/research/gr04/implications.png)
+
+판매자가 고객 불만을 선별할 때는 부정 리뷰 재현율이 중요하다. 플랫폼이 AI로 리뷰를 요약할 때도 **구매자가 알아야 할 단점이 요약에서 빠지는지** 점검할 필요가 있다.
+
+**연구 한계** · 한 데이터셋에서 별점 라벨과의 일치도를 측정했다. 실제 문장의 감성과 별점이 다를 수 있으며, 중립 리뷰와 다른 쇼핑 플랫폼에 대한 검증이 남아 있다.
+
+---
+
+</details>
+
 ### 2.7 경진대회 프로젝트
 
 <details id="제1회-신약개발-ai-경진대회">
@@ -1071,7 +1202,8 @@ Two-part model의 1단계에서는 전체 8,500개 행정동-월을 대상으로
 
 
 **기간:** 2023.08 ~ 2023.09  
-**결과:** [**46위 · 상위 6%대 · Final Score 28.19686**](https://dacon.io/competitions/official/236127/leaderboard)  
+**결과:** [**46위 · 상위 6~7% · Final Score 28.19686**](https://dacon.io/competitions/official/236127/leaderboard)
+
 **대회:** [DACON 제1회 신약개발 AI 경진대회](https://dacon.io/competitions/official/236127/overview/description)
 
 SMILES로 표현된 화합물 구조를 RDKit 기반 descriptor·fingerprint로 변환하고, **HLM·MLM 대사안정성 회귀를 위한 target별 Feature 조합과 앙상블 모델을 교차검증**했다.
@@ -1107,7 +1239,7 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 
 ##### 결과
 
-공식 리더보드에서 **46위 · Final Score 28.19686**을 기록했고, 당시 기록 기준 **상위 6%대**였다.
+공식 리더보드에서 **46위 · Final Score 28.19686**을 기록했고, 당시 기록 기준 **상위 6~7%**였다.
 
 </details>
 
@@ -1283,9 +1415,11 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 
 `Pandas` · `Matplotlib` · `Correlation Analysis` · `KoNLPy` · `WordCloud`
 
+<a id="3-연구-및-논문"></a>
+
 </details>
 
-## 3. 연구 및 논문
+## 3. 연구 및 학술 성과
 
 ### 3.1 2022
 
@@ -1312,6 +1446,15 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 - 저자 순서: 제3저자
 - DOI: `10.26355/eurrev_202307_33153`
 - Official: https://www.europeanreview.org/article/33153
+
+### 3.3 2026 동계학술대회 대상
+
+**생성형 AI(LLM)와 전통 머신러닝의 온라인 쇼핑 리뷰 감성분류 성능 비교**
+
+- 개요: 같은 리뷰에서 여섯 모델의 분류 성능과 부정 리뷰 누락, 처리 시간 및 비용을 비교했다.
+- 학술대회: 국제e-비즈니스학회 동계학술대회 · 2026.12.19
+- 수상: 신진학자 논문 발표 대상 · 서강대학교 4인 공동 연구
+- [연구 설계와 분석 결과](#264-온라인-쇼핑-리뷰-감성분류에서-llm과-머신러닝의-성능-비교) · [서강대학교 AI·SW대학원 공지](https://gsinfo.sogang.ac.kr/gsinfo/8553/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ3NpbmZvJTJGMjUzNiUyRjQyNzQ5NCUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbHNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJnc0VuZGRlU3RyJTNEJTI2cGFzc3dvcmQlM0QlMjY%3D)
 
 ---
 
@@ -1362,7 +1505,7 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 
 ## 6. 대회 및 활동
 
-- **제1회 신약개발 AI 경진대회** — 46위 · 상위 6%대 · Final Score 28.19686
+- **제1회 신약개발 AI 경진대회** — 46위 · 상위 6~7% · Final Score 28.19686
 - **제주도 도로 교통량 예측 AI 경진대회** — 63위 · 상위 8%대 · Final Score 3.14746
 - 조선대학교 치매국책연구단 연구 지원 활동
 - 데이터 분석·AI 교육 과정 팀 프로젝트
@@ -1378,6 +1521,7 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 
 ### 수상
 
+- **국제e-비즈니스학회 동계학술대회 신진학자 논문 발표 대상** — 서강대학교 4인 공동 수상, 2026.12.19
 - **핵심융합프로젝트 최우수상** — 스마트미디어인재개발원, 2020.01
 - **Java Pestival 우수상** — 스마트미디어인재개발원, 2019.11
 
@@ -1407,9 +1551,9 @@ SMILES를 RDKit molecule로 변환한 뒤 물리화학 descriptor와 구조 fing
 
 ### Model Validation / Explainability
 
-`Cross Validation` · `Independent Test Set` · `Precision-Recall Analysis` · `SHAP` · `LIME` · `Grad-CAM`
+`Cross Validation` · `Independent Test Set` · `LLM Evaluation` · `Precision-Recall Analysis` · `SHAP` · `LIME` · `Grad-CAM`
 
-교차검증·독립 평가를 통한 모델 일반화 성능 확인과 예측·탐지 주요 요인 분석
+교차검증과 독립 평가로 일반화 성능을 확인하고, 예측 근거와 오류 유형을 분석한다. 리뷰 분류에서는 LLM과 지도학습 모델의 성능 차이와 처리 비용을 비교했다.
 
 ### Security Analytics / AI Risk
 
@@ -1427,7 +1571,7 @@ Feature 생성·저장·재처리 파이프라인 구성과 반복 실행·처�
 ### API / Model Serving & Operations
 
 `FastAPI` · `ONNX` · `vLLM` · `OpenAI-compatible API` · `OpenAPI / JSON Schema`\
-`Docker` · `Docker Compose` · `Model Runtime Management` · `GPU Resource Management` · `Prometheus` · `Grafana` · `Loki`
+`Docker` · `Docker Compose` · `Model Runtime Management` · `GPU Resource Management` · `Observability` · `Prometheus` · `Grafana` · `Loki`
 
 모델 API 제공과 Runtime 실행·전환, GPU 자원 관리·관측·검증을 위한 Serving 구조 설계·구현
 
@@ -1445,13 +1589,13 @@ AI-assisted Development 활용과 코드·설정 계약, 자동화 테스트 및
 ### Profile
 
 - [GitHub Profile](https://github.com/so9093-K)
-- [Notion Portfolio](https://soyanchan.notion.site/ML-Engineer-30f3ca337c32803aac22e1a4305872db)
 - [DACON Profile](https://dacon.io/myprofile/415766/home)
 
 ### 주요 GitHub 저장소
 
 - [Explainable Anomaly Analysis - UEBA Public Reproduction](https://github.com/so9093-K/explainable-anomaly-analysis)
 - [On-Premises AI Model Serving Platform](https://github.com/so9093-K/On-Premises-LLM-Serving-Platform)
+- [Industrial PHM Framework](https://github.com/so9093-K/industrial-phm-framework)
 - [Multivariate Time-Series Anomaly Detection](https://github.com/so9093-K/multivariate-time-series-anomaly-detection-)
 - [Naver Review / Recommendation Analysis](https://github.com/so9093-K/Recommand_analysis)
 
@@ -1474,5 +1618,6 @@ AI-assisted Development 활용과 코드·설정 계약, 자동화 테스트 및
 | 2021.11 ~ 2024.06 | 경력 | 엔서 · 의료 AI 연구개발 · 의료기기 검증·인허가 · 임상 단계 진입 |
 | 2022 ~ 2023 | 연구 성과 | fNIRS 기반 알츠하이머 관련 국제학술지 논문 2편 · 제3저자 |
 | 2024.10 ~ 2025.08 | 경력 | 네비웍스 DX기술팀 · 연구원 (산업 AIoT·시계열) |
-| 2025.08 ~ 현재 | 경력 | 위즈베라 · AI/ML 개발 |
+| 2025.08 ~ 2026.12 | 경력 | 위즈베라 · AI/ML 개발 |
 | 2026.03 ~ 현재 | 학력 | 서강대학교 AI·SW대학원 데이터사이언스 석사과정 |
+| 2026.12.19 | 학술대회 | 국제e-비즈니스학회 동계학술대회 신진학자 논문 발표 대상 · 온라인 쇼핑 리뷰 감성분류 공동 연구 |

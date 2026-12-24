@@ -1,6 +1,14 @@
 </div>
 <script>
   (function () {
+    var nav = document.querySelector('.detail-top');
+    if (nav && document.getElementById('21-프로젝트-맵')) {
+      var map = document.createElement('a');
+      map.className = 'detail-map';
+      map.href = '#21-프로젝트-맵';
+      map.textContent = '프로젝트 맵 ↑';
+      nav.appendChild(map);
+    }
     function openTargetDetails() {
       if (!window.location.hash) return;
 
@@ -13,6 +21,66 @@
         details.open = true;
         details = details.parentElement ? details.parentElement.closest("details") : null;
       }
+    }
+
+    var poster = document.querySelector('a[href="assets/phm/flow.mp4"] img');
+    if (poster) {
+      var player = document.createElement('video');
+      var cover = poster.closest('a');
+      var project = cover.closest('details');
+      var clips = project.querySelectorAll('a[href^="assets/phm/"][href$=".mp4"]');
+      var choices = document.createElement("span");
+      choices.className = "phm-choices";
+      if (player.canPlayType('video/mp4; codecs="avc1.64001f"')) {
+        player.className = 'phm-player';
+        player.controls = true;
+        player.playsInline = true;
+        player.muted = true;
+        player.preload = 'none';
+        player.poster = poster.src;
+        player.src = cover.href;
+        player.setAttribute('aria-label', poster.alt);
+        cover.replaceWith(player);
+        var menu = player.parentElement.nextElementSibling;
+        menu.replaceChildren(choices);
+        clips.forEach(function (clip) {
+          if (clip === cover) return;
+          choices.appendChild(clip);
+          if (clip.href === player.src) clip.setAttribute('aria-current', 'true');
+          clip.addEventListener('click', function (event) {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            clips.forEach(function (item) { item.removeAttribute('aria-current'); });
+            clip.setAttribute('aria-current', 'true');
+            player.setAttribute('aria-label', clip.textContent);
+            if (player.src !== clip.href) player.src = clip.href;
+            player.play().catch(function () { /* Keep native playback controls. */ });
+            player.scrollIntoView({ block: 'nearest' });
+          });
+        });
+        project.addEventListener('toggle', function () {
+          if (!project.open) player.pause();
+        });
+      }
+    }
+
+    var clipsInView = document.querySelectorAll('.review-clip');
+    if (clipsInView.length && 'IntersectionObserver' in window) {
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var clip = entry.target;
+          if (entry.intersectionRatio < 0.3) {
+            if (!clip.paused) clip.dataset.resume = "true";
+            clip.pause();
+          } else if (!reducedMotion.matches && (!clip.played.length || clip.dataset.resume)) {
+            delete clip.dataset.resume;
+            clip.muted = true;
+            clip.play().catch(function () { /* Native controls allow manual playback. */ });
+          }
+        });
+      }, { threshold: 0.3 });
+      clipsInView.forEach(function (clip) { observer.observe(clip); });
     }
 
     openTargetDetails();

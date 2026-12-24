@@ -98,7 +98,7 @@ def landing_html(data: dict) -> str:
     for p in data["featured_projects"]:
         cover = p.get("cover_asset")
         cover_html = (
-            f'''<a class="project-cover" href="{project_detail_href(p)}" aria-label="{esc(p["title"])} 상세 보기" draggable="false" data-preview-src="{esc(cover)}" data-analytics-event="click_project_details" data-analytics-location="project-cover" data-project-anchor="{esc(p.get("anchor", ""))}" data-project-title="{esc(p["title"])}">
+            f'''<a class="project-cover" href="{project_detail_href(p)}" aria-label="{esc(p["title"])} 상세 보기" draggable="false" data-analytics-event="click_project_details" data-analytics-location="project-cover" data-project-anchor="{esc(p.get("anchor", ""))}" data-project-title="{esc(p["title"])}">
               <img class="project-cover-thumb" src="{esc(cover)}" alt="{esc(p["title"])} 대표 이미지" loading="lazy" draggable="false">
             </a>'''
             if cover else ""
@@ -110,7 +110,7 @@ def landing_html(data: dict) -> str:
           {cover_html}
           <div class="project-body">
             <div class="project-meta"><span>{esc(p["category"])}</span><span>{esc(p["period"])}</span></div>
-            <h3>{esc(p["title"])}</h3>
+            <h3><a href="{project_detail_href(p)}">{esc(p["title"])}</a></h3>
             <p>{esc(p["summary"])}</p>
             <div class="tags">{render_tags(p.get("tags", []))}</div>
             <div class="card-links"><a href="{project_detail_href(p)}" data-analytics-event="click_project_details" data-analytics-location="project-card" data-project-anchor="{esc(p.get("anchor", ""))}" data-project-title="{esc(p["title"])}">Details</a>{repo_link}</div>
@@ -135,10 +135,11 @@ def landing_html(data: dict) -> str:
       </article>''' for x in data["competitions"])
 
     publications = "".join(f'''
-      <article class="compact-card publication-card">
+      <article class="compact-card publication-card{' award-card' if x.get('award') else ''}">
+        {'<strong class="award-label">' + esc(x["award"]) + '</strong>' if x.get('award') else ''}
         <h3>{f'<a href="{esc(x["url"])}">{esc(x["title"])}</a>' if x.get("url") else esc(x["title"])}</h3>
         <p class="publication-summary">{esc(x.get("summary", ""))}</p>
-        <p class="publication-meta">{esc(x["year"])} · {esc(x["journal"])}</p>
+        <p class="publication-meta">{esc(x["journal"] if x.get("award") else x["year"] + " · " + x["journal"])}</p>
         <p class="publication-meta">{esc(x.get("author", ""))}</p>
       </article>''' for x in data["publications"])
 
@@ -164,21 +165,6 @@ def landing_html(data: dict) -> str:
   <link rel="stylesheet" href="assets/site.css">
   <style>
     .project-cover, .project-cover-thumb {{ -webkit-user-drag: none; user-select: none; }}
-    #project-preview-layer[hidden] {{ display: none !important; }}
-    #project-preview-layer {{
-      position: fixed; left: 50%; top: 50%; z-index: 1000;
-      width: min(880px, calc(100vw - 64px)); aspect-ratio: 16 / 9; padding: 10px;
-      background: var(--figure-bg); border: 1px solid var(--line); border-radius: 12px;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, .46); transform: translate(-50%, -50%);
-      pointer-events: none;
-    }}
-    #project-preview-layer img {{
-      display: block; width: 100%; height: 100%; object-fit: contain;
-      background: var(--figure-bg); -webkit-user-drag: none; user-select: none;
-    }}
-    @media (hover: none), (pointer: coarse), (max-width: 820px) {{
-      #project-preview-layer {{ display: none !important; }}
-    }}
   </style>
 </head>
 <body>
@@ -219,7 +205,7 @@ def landing_html(data: dict) -> str:
   <section class="section" id="capabilities">
     <div class="section-head">
       <p class="section-kicker">Core capabilities</p>
-      <div><h2>데이터 이해에서 모델 운영 구조까지</h2><p class="section-intro">도메인이 달라도 데이터의 구조와 품질을 파악하고 Feature/Input을 설계한 뒤 모델을 검증·설명하고 실제 활용 구조로 연결하는 흐름을 중심으로 일해 왔다.</p></div>
+      <div><h2>데이터 이해에서 모델 운영 구조까지</h2><p class="section-intro">의료에서는 피험자별 반응을, 제조에서는 설비 상태를, 보안에서는 사용자별 행동을 기준으로 분석 단위를 정했다.</p></div>
     </div>
     <div class="capability-grid">{capabilities}</div>
   </section>
@@ -227,7 +213,7 @@ def landing_html(data: dict) -> str:
   <section class="section" id="projects">
     <div class="section-head">
       <p class="section-kicker">Selected projects</p>
-      <div><h2>대표 프로젝트</h2><p class="section-intro">Security AI, ML/Data Pipeline, Serving, Manufacturing Time-Series, Medical AI, Graduate Research의 대표 사례다. 전체 {esc(data["project_count"])}개 프로젝트는 상세 문서에서 확인할 수 있다.</p></div>
+      <div><h2>대표 프로젝트</h2><p class="section-intro">이상징후를 발견하고 원인을 조사하는 과정부터 모델을 운영하는 시스템까지 다룬다. <a href="portfolio.html#21-프로젝트-맵">전체 {esc(data["project_count"])}개 프로젝트 보기</a></p></div>
     </div>
     <div class="project-grid">{"".join(projects)}</div>
   </section>
@@ -243,7 +229,7 @@ def landing_html(data: dict) -> str:
   <section class="section" id="research">
     <div class="section-head">
       <p class="section-kicker">Research</p>
-      <div><h2>연구 및 논문</h2><p class="section-intro">fNIRS 기반 Alzheimer 관련 연구와 현재 데이터사이언스 석사과정을 병행하고 있다.</p></div>
+      <div><h2>연구 및 학술 성과</h2><p class="section-intro">의료 생체신호 연구로 국제학술지 논문 두 편에 참여했다. 대학원에서는 온라인 쇼핑 리뷰를 대상으로 생성형 AI와 전통 머신러닝을 비교했다.</p></div>
     </div>
     <div class="compact-grid">{publications}</div>
   </section>
@@ -273,7 +259,7 @@ def landing_html(data: dict) -> str:
     <p class="skills-more"><a href="portfolio.html#{skills_anchor}">전체 Technical Skills 보기 →</a></p>
   </section>
 </main>
-<div id="project-preview-layer" hidden aria-hidden="true"><img alt=""></div>
+
 <footer class="footer">
   <div class="footer-links">
     <a href="portfolio.html" data-analytics-event="click_full_portfolio" data-analytics-location="footer">Full Portfolio</a>
@@ -296,77 +282,26 @@ document.addEventListener('click', (event) => {{
   window.gtag('event', link.dataset.analyticsEvent, params);
 }});
 </script>
-<script>
-(() => {{
-  const media = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 821px)');
-  const preview = document.getElementById('project-preview-layer');
-  const previewImage = preview?.querySelector('img');
-  const covers = Array.from(document.querySelectorAll('.project-cover'));
-  if (!preview || !previewImage || covers.length === 0) return;
 
-  let openTimer = 0;
-  let activeCover = null;
-
-  const clearOpenTimer = () => {{
-    if (openTimer) {{ window.clearTimeout(openTimer); openTimer = 0; }}
-  }};
-
-  const hidePreview = () => {{
-    clearOpenTimer();
-    activeCover = null;
-    preview.hidden = true;
-    previewImage.removeAttribute('src');
-  }};
-
-  const showPreview = (cover) => {{
-    if (!media.matches) return;
-    const src = cover.dataset.previewSrc;
-    if (!src) return;
-    activeCover = cover;
-    previewImage.src = src;
-    preview.hidden = false;
-  }};
-
-  const schedulePreview = (cover) => {{
-    clearOpenTimer();
-    if (!media.matches) return;
-    openTimer = window.setTimeout(() => {{
-      openTimer = 0;
-      if (cover.matches(':hover') || cover === document.activeElement) showPreview(cover);
-    }}, 180);
-  }};
-
-  covers.forEach((cover) => {{
-    cover.addEventListener('pointerenter', () => schedulePreview(cover));
-    cover.addEventListener('pointerleave', () => {{
-      clearOpenTimer();
-      if (activeCover === cover) hidePreview();
-    }});
-    cover.addEventListener('focus', () => schedulePreview(cover));
-    cover.addEventListener('blur', () => {{
-      clearOpenTimer();
-      if (activeCover === cover) hidePreview();
-    }});
-    cover.addEventListener('dragstart', (event) => event.preventDefault());
-  }});
-
-  document.addEventListener('dragstart', (event) => {{
-    if (event.target instanceof Element && event.target.closest('.project-cover')) event.preventDefault();
-  }}, true);
-
-  media.addEventListener?.('change', (event) => {{
-    if (!event.matches) hidePreview();
-  }});
-}})();
-</script>
 </body>
 </html>
 '''
 
 
+def review_video(match: re.Match[str]) -> str:
+    """Keep animated GIFs in GitHub Markdown and use seekable clips on the site."""
+    label, stem = match.groups()
+    poster = f' poster="{stem}.png"' if (ROOT / f"{stem}.png").exists() else ""
+    return (
+        f'<video class="review-clip" controls muted playsinline loop preload="none"{poster} '
+        f'aria-label="{html.escape(label)}" src="{stem}.mp4">'
+        f'<a href="{stem}.gif">{html.escape(label)}</a></video>'
+    )
+
+
 def build_markdown_page(source: Path, output: Path, title: str) -> None:
     cmd = [
-        "pandoc", str(source),
+        "pandoc",
         "-f", "gfm+raw_html", "-t", "html5",
         "--standalone", "--quiet",
         "--metadata", f"title={title}",
@@ -376,7 +311,12 @@ def build_markdown_page(source: Path, output: Path, title: str) -> None:
         "--include-after-body", str(SITE_SRC / "detail_footer.html"),
         "-o", str(output),
     ]
-    subprocess.run(cmd, cwd=ROOT, check=True)
+    markdown = source.read_text(encoding="utf-8")
+    markdown = re.sub(
+        r"!\[([^\]\n]+)\]\((assets/research/gr04/(?:case17|case18|mcnemar|runtime))\.gif\)",
+        review_video, markdown,
+    )
+    subprocess.run(cmd, cwd=ROOT, input=markdown.encode("utf-8"), check=True)
     inject_google_analytics_head(output)
 
 
@@ -527,7 +467,7 @@ def validate_output(out: Path, data: dict) -> None:
 
     for project in data["featured_projects"] + data["competitions"]:
         anchor = project.get("anchor")
-        if anchor and anchor not in portfolio_ids:
+        if not anchor or anchor not in portfolio_ids:
             raise RuntimeError(f"project anchor missing from portfolio.html: {anchor}")
 
 
